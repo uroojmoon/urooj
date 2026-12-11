@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urooj Ijaz, UI/UX Designer</title>
+<meta name="description" content="Urooj Ijaz is a UI/UX designer creating mobile apps, websites and SaaS dashboards in Figma.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--canvas:#ECEBF4;--ink:#1B1440;--select:#3B3BFF;--pink:#FF5FA2;--sun:#FFC83D;--mint:#35D0A5;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Bricolage Grotesque',system-ui,sans-serif;color:var(--ink);line-height:1.55;overflow-x:clip;
+  background:var(--canvas) radial-gradient(#1b144022 1.2px,transparent 1.2px) 0 0/24px 24px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--select);outline-offset:4px}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+nav{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:6px;
+  background:var(--ink);color:#fff;border-radius:14px;white-space:nowrap}
+nav a{text-decoration:none;padding:7px 14px;border-radius:9px;font-size:15px}
+nav a:hover{background:var(--select)}
+
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;padding:100px 0 60px}
+.frame{position:relative;border:2px solid var(--select);padding:.1em .25em .18em;font-size:clamp(100px,15vw,176px);cursor:grab;touch-action:none;user-select:none}
+.frame h1{font-size:1em;line-height:.88;letter-spacing:-.045em;font-weight:800}
+.frame h1 span{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.08em}
+.frame h1 i{display:block;font-style:normal;animation:rise .9s cubic-bezier(.2,.9,.2,1) both}
+.frame h1 span+span i{animation-delay:.12s}
+@keyframes rise{from{transform:translateY(105%)}}
+.h{position:absolute;width:12px;height:12px;background:#fff;border:2px solid var(--select)}
+.h:nth-of-type(1){top:-7px;left:-7px}.h:nth-of-type(2){top:-7px;right:-7px}
+.h:nth-of-type(3){bottom:-7px;left:-7px}.h:nth-of-type(4){bottom:-7px;right:-7px}
+.size{position:absolute;left:50%;top:calc(100% + 10px);transform:translateX(-50%);background:var(--select);color:#fff;font-size:13px;padding:2px 9px;border-radius:4px;white-space:nowrap}
+.role{margin-top:64px;font-size:clamp(22px,3vw,30px);font-weight:600}
+.intro{max-width:56ch;margin-top:10px}
+.btn{display:inline-block;margin-top:26px;background:var(--ink);color:#fff;text-decoration:none;padding:13px 24px;border-radius:12px;font-weight:600;transition:background .2s,transform .2s}
+.btn:hover{background:var(--select);transform:translateY(-3px)}
+.chip{position:absolute;padding:12px 18px;font-weight:600;border-radius:4px;cursor:grab;touch-action:none;user-select:none;box-shadow:4px 6px 0 #1b14401f}
+.c1{background:var(--sun);left:2%;top:18%;rotate:-7deg}
+.c2{background:var(--pink);right:3%;top:22%;rotate:6deg}
+.c3{background:var(--mint);right:9%;bottom:14%;rotate:-4deg}
+.c4{background:var(--select);color:#fff;left:8%;bottom:16%;rotate:5deg}
+.c5{background:#fff;left:4%;top:48%;rotate:-3deg}
+.c6{background:#7e7b7b;right:6%;top:50%;rotate:-6deg}
+.c7{background:#bfe504;left:-10%;top:60%;rotate:-6deg}
+
+
+.cursor{position:fixed;left:0;top:0;pointer-events:none;z-index:30;opacity:0}
+.cursor svg{display:block}
+.cursor b{display:inline-block;margin-left:14px;background:var(--pink);font-size:13px;padding:2px 9px;border-radius:2px 10px 10px 10px}
+
+.band{background:var(--ink);color:#fff;overflow:hidden;padding:18px 0;rotate:-1.5deg;width:104%;margin-left:-2%}
+.track{display:flex;width:max-content;animation:slide 28s linear infinite;font-size:clamp(24px,4vw,40px);font-weight:600}
+.track span{padding-right:56px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+h2{font-size:clamp(40px,7vw,84px);line-height:1;letter-spacing:-.035em;font-weight:800}
+section{padding-top:130px}
+.work h2{margin-bottom:48px}
+.board{position:sticky;top:84px;margin-bottom:12vh;border-radius:24px;padding:clamp(20px,3.5vw,44px);display:grid;grid-template-columns:1fr 1.5fr;gap:34px;align-items:center;min-height:min(560px,78svh);transform-origin:top center}
+.board h3{font-size:clamp(36px,4.6vw,60px);line-height:1;font-weight:800;letter-spacing:-.025em}
+.board .kind{font-weight:600;font-size:20px;margin:12px 0}
+.autonex{background:var(--sun)}
+.medora{background:var(--select);color:#fff;top:104px}
+.dente{background:var(--mint);top:124px}
+.shot{position:relative;aspect-ratio:16/10;background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 24px 50px -20px #1b144088}
+.shot p{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:20px;border:2px dashed #1b144055;border-radius:14px}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 4s ease}
+.shot:hover img{object-position:bottom}
+
+.skills ul{list-style:none;margin-top:36px;border-top:2px solid var(--ink)}
+.skills li{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:26px 12px;border-bottom:2px solid var(--ink);align-items:center;transition:background .25s,color .25s,padding .25s}
+.skills li:hover{background:var(--ink);color:#fff;padding-inline:28px}
+.skills strong{font-size:clamp(24px,3.6vw,44px);line-height:1.1}
+
+footer{margin-top:140px;background:var(--ink);color:#fff;padding:100px 0 40px;text-align:center}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:36px 0 70px}
+.links a,.links span{border:2px solid #fff;border-radius:99px;padding:12px 26px;text-decoration:none;font-weight:600}
+.links a:hover{background:#fff;color:var(--ink)}
+.links span{opacity:.55;border-style:dashed}
+
+@media(max-width:760px){
+  .board{grid-template-columns:1fr;gap:22px;position:relative;top:0;margin-bottom:22px;min-height:0}
+  .chip{display:none}
+  .skills li{grid-template-columns:1fr;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#skills">What I do</a><a href="#contact">Contact</a></nav>
+
+<div class="cursor" aria-hidden="true">
+  <svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 1l6 16 2.5-6.5L16 8z" fill="#FF5FA2" stroke="#1B1440" stroke-width="1.5"/></svg>
+  <b>Urooj</b>
+</div>
+
+<main>
+  <header class="hero wrap">
+    <div class="chip c1" data-drag>Mobile apps</div>
+    <div class="chip c2" data-drag>Websites</div>
+    <div class="chip c3" data-drag>SaaS dashboards</div>
+    <div class="chip c4" data-drag>Landing pages</div>
+    <div class="chip c5" data-drag>Figma</div>
+    <div class="chip c6" data-drag>Wireframing</div>
+    <div class="chip c7" data-drag>Prototyping</div>
+    <div class="frame" data-drag>
+      <h1><span><i>Urooj</i></span><span><i>Ijaz</i></span></h1>
+      <b class="h"></b><b class="h"></b><b class="h"></b><b class="h"></b>
+      <div class="size" aria-hidden="true"></div>
+    </div>
+    <p class="role">UI/UX Designer</p>
+    <p class="intro">I'm Urooj, with 3+ years of experience creating intuitive, user-friendly and visually engaging digital experiences. I turn ideas into thoughtful designs in Figma.</p>
+    <a class="btn" href="#work">See my work</a>
+  </header>
+
+  <div class="band" aria-hidden="true"><div class="track">
+    <span>Mobile app design</span><span>Website design</span><span>SaaS dashboards</span><span>Designed in Figma</span>
+    <span>Mobile app design</span><span>Website design</span><span>SaaS dashboards</span><span>Designed in Figma</span>
+  </div></div>
+
+  <section class="work wrap" id="work">
+    <h2>Selected work</h2>
+    <article class="board autonex">
+      <div><h3>AUTONEX</h3><p class="kind">Car rental and travel platform</p>
+      <p>A modern platform that makes exploring vehicles and booking car rentals simple and convenient.</p></div>
+      <div class="shot"><p>Add autonex.png<br>to show this project</p><img src="autonex.png" alt="AUTONEX screen design" onerror="this.remove()"></div>
+    </article>
+    <article class="board medora">
+      <div><h3>MEDORA</h3><p class="kind">SaaS Dashboard</p>
+      <p>A dashboard that presents complex information through clear layouts and intuitive data visualization.</p></div>
+      <div class="shot"><p>Add medora.png<br>to show this project</p><img src="medoraa.png" alt="MEDORA dashboard design" onerror="this.remove()"></div>
+    </article>
+    <article class="board dente">
+      <div><h3>DENTÉ</h3><p class="kind">Dental Clinic Website</p>
+      <p>A healthcare website concept designed to build trust and make dental services easier to access.</p></div>
+      <div class="shot"><p>Add dente.png<br>to show this project</p><img src="dentee.png" alt="DENTÉ website design" onerror="this.remove()"></div>
+    </article>
+
+    <article class="board autonex">
+      <div><h3>MISE</h3><p class="kind">Luxury Event Planning App</p>
+      <p>MISE The Art of Hosting MISE is a luxury mobile application for event planning that unites creativity and organization. MISE concept is about making event hosting more pleasant and easier.</p></div>
+      <div class="shot"><p>Add mise.png<br>to show this project</p><img src="mise.png" alt="DENTÉ website design" onerror="this.remove()"></div>
+    </article>
+
+    <article class="board medora">
+      <div><h3>NATURÉVA</h3><p class="kind">Wellness E-commerce Website</p>
+      <p>NATURÉVA, a natural wellness brand centered on health and wellness.</p></div>
+      <div class="shot"><p>Add natureva.png<br>to show this project</p><img src="natureva.png" alt="DENTÉ website design" onerror="this.remove()"></div>
+    </article>
+  </section>
+
+  <section class="skills wrap" id="skills">
+    <h2>What I do</h2>
+    <ul>
+      <li><strong>Mobile app design</strong><span>App screens and flows that feel clear and easy to use.</span></li>
+      <li><strong>Website design</strong><span>Engaging websites that help visitors find what they need.</span></li>
+      <li><strong>SaaS dashboards</strong><span>Complex data arranged so it can be read and acted on.</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's design something together</h2>
+    <div class="links" id="links"></div>
+    <p>© 2026 Urooj Ijaz</p>
+  </div>
+</footer>
+
+<script>
+const LINKS = {
+  Email: "uroojijaz66@gmail.com",     
+  LinkedIn: "https://www.linkedin.com/in/urooj-ijaz/",  
+  Behance: "https://www.behance.net/UroojCreates"    
+};
+
+const box = document.getElementById('links');
+for (const [name, value] of Object.entries(LINKS)) {
+  const el = document.createElement(value ? 'a' : 'span');
+  el.textContent = value ? name : name + ' coming soon';
+  if (value) {
+    el.href = name === 'Email' ? 'mailto:' + value : value;
+    if (name !== 'Email') { el.target = '_blank'; el.rel = 'noopener'; }
+  }
+  box.append(el);
+}
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const frame = document.querySelector('.frame'), size = document.querySelector('.size');
+new ResizeObserver(() => size.textContent = frame.offsetWidth + ' × ' + frame.offsetHeight).observe(frame);
+
+// Drag the name and notes (mouse only, so touch screens still scroll)
+document.querySelectorAll('[data-drag]').forEach(el => {
+  let x = 0, y = 0, sx, sy, on = false;
+  el.addEventListener('pointerdown', e => {
+    if (e.pointerType !== 'mouse') return;
+    on = true; sx = e.clientX - x; sy = e.clientY - y; el.setPointerCapture(e.pointerId);
+  });
+  el.addEventListener('pointermove', e => {
+    if (!on) return;
+    x = e.clientX - sx; y = e.clientY - sy; el.style.translate = x + 'px ' + y + 'px';
+    if (el === frame) size.textContent = 'x ' + Math.round(x) + '  y ' + Math.round(y);
+  });
+  el.addEventListener('pointerup', () => on = false);
+  el.addEventListener('pointercancel', () => on = false);
+});
+
+// Named cursor that trails the mouse
+if (!calm && matchMedia('(pointer: fine)').matches) {
+  const c = document.querySelector('.cursor');
+  let tx = 0, ty = 0, x = 0, y = 0;
+  addEventListener('mousemove', e => { tx = e.clientX + 14; ty = e.clientY + 14; c.style.opacity = 1; });
+  (function loop() {
+    x += (tx - x) * .14; y += (ty - y) * .14;
+    c.style.transform = `translate(${x}px,${y}px)`;
+    requestAnimationFrame(loop);
+  })();
+}
+
+// Earlier artboards shrink back as the next one stacks on top
+const boards = [...document.querySelectorAll('.board')];
+addEventListener('scroll', () => {
+  if (calm || innerWidth <= 760) return;
+  boards.slice(0, -1).forEach((b, i) => {
+    const gap = boards[i + 1].getBoundingClientRect().top - b.getBoundingClientRect().top;
+    const p = Math.min(1, Math.max(0, 1 - gap / b.offsetHeight));
+    b.style.scale = 1 - p * .06;
+  });
+}, { passive: true });
+</script>
+</body>
+</html>
