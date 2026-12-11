@@ -506,14 +506,33 @@ footer{
 
   /* Project cards */
 
-  .board{
+  
+/* Project cards - Mobile sticky stacking */
+
+.board{
     grid-template-columns:1fr;
     gap:22px;
-    position:relative;
-    top:0;
-    margin-bottom:22px;
-    min-height:0;
-  }
+    position:sticky;
+    top:85px;
+    margin-bottom:25px;
+    min-height:420px;
+    padding:24px;
+    border-radius:20px;
+}
+
+.board h3{
+    font-size:38px;
+}
+
+.board .kind{
+    font-size:17px;
+}
+
+.shot{
+    width:100%;
+    aspect-ratio:16/10;
+}
+
 
   /* Skills */
 
@@ -837,7 +856,7 @@ const boards = [...document.querySelectorAll('.board')];
 
 addEventListener('scroll', () => {
 
-  if (calm || innerWidth <= 760) return;
+  if (calm) return;
 
   boards.slice(0, -1).forEach((b, i) => {
 
